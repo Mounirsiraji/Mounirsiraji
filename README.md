@@ -1,6 +1,12 @@
 # 👋 Salut ! Je suis Mounir, un Data Analyst passionné,formé, opérationnel et certifié IBM.
 
-Actuellement en quête d'une alternance stimulante à partir de septembre 2025 pour mettre mes compétences au service de projets à fort impact.
+🚀 Data Scientist | Expert Métier & Audit de Données
+
+Actuellement en stage chez Seker IT, je mobilise l'IA et l'automatisation pour transformer des données complexes en leviers décisionnels.
+
+🎯 À l'écoute d'opportunités (Emploi / Alternance) à partir de septembre 2026 pour relever des défis à fort impact social et technologique.
+
+💡 Ma valeur ajoutée : 9 ans d'expertise métier dans l'investigations, l'insertion, les flux publics et les données DSN, combinés à une maîtrise technique de la Data (Python, SQL, Machine Learning, Power BI).
 
 ---
 
