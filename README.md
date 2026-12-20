@@ -2,7 +2,7 @@
 
 🚀 Data Scientist | Expert Métier & Audit de Données
 
-Actuellement en stage chez Seker IT, je mobilise l'IA et l'automatisation pour transformer des données complexes en leviers décisionnels.
+Actuellement en mission chez Seker IT, je mobilise l'IA et l'automatisation pour transformer des données complexes en leviers décisionnels.
 
 🎯 À l'écoute d'opportunités pour relever des défis à fort impact social et technologique.
 
