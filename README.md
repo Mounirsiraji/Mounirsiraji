@@ -46,7 +46,7 @@ Voici un aperçu de mes outils et compétences :
 
 ### 🤝 Connectons-nous !
 
-Je suis ouvert aux opportunités d'alternance où je pourrai continuer à apprendre, à innover et à contribuer activement.
+Je suis ouvert aux opportunités où je pourrai continuer à apprendre, à innover et à contribuer activement.
 
 * **LinkedIn :** [www.linkedin.com/in/mounir-siraji-389b2ba5]
 * **Email :** conseilmounir@gmail.com
